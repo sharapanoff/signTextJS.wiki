@@ -8,6 +8,6 @@ branches:
 
 * [signTextJsPlus (fix v50)](https://github.com/sharapanoff/signTextJS/tree/signTextJsPlus_fix_v50) - fix of **signTextJS Plus** to work in ff50; see [release](https://github.com/sharapanoff/signTextJS/releases/tag/v0.0.1)
 
-* [signTextJsPlus (fix e10s)](https://github.com/sharapanoff/signTextJS/tree/signTextJsPlus_fix_e10s) - fix of **signTextJS Plus** to work in e10s; see [release](https://github.com/sharapanoff/signTextJS/releases/tag/v0.0.2)
+* [signTextJsPlus (fix e10s)](https://github.com/sharapanoff/signTextJS/tree/signTextJsPlus_fix_e10s) - ALFA fix of **signTextJS Plus** to work in e10s; see [release](https://github.com/sharapanoff/signTextJS/releases/tag/v0.0.2)
 
 
