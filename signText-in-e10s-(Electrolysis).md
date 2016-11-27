@@ -1,6 +1,5 @@
-use https://github.com/sharapanoff/signTextJS/tree/master
-
-download the source and load the addon by **about:debugging** -> **Load Temporary Add-on**
+### Download alfa version
+[signTextJsPlus (fix e10s)](https://github.com/sharapanoff/signTextJS/releases/tag/v0.0.2)
 
 ### Changes:
 * split the code into content-script and addon-script
